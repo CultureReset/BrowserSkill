@@ -1,3 +1,14 @@
+> **CultureReset fork of [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill).** Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
+>
+> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/Tencent/BrowserSkill).
+>
+> The upstream README follows unchanged.
+
+---
+
 # BrowserSkill
 
 <p align="center">
